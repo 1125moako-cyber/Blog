@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ▼ 記事のタイトルと説明 ▼ -->
+  <title>このサイトをはじめました | Rafael</title>
+  <meta name="description" content="個人サイトをつくった理由と、これからやりたいこと。" />
+  <!-- パスが posts/ の中なので、CSS や画像は ../ で1つ上の階層を指します -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" class="brand">Rafael<span>.</span></a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="../index.html#about">自己紹介</a></li>
+          <li><a href="../index.html#experience">経歴・スキル</a></li>
+          <li><a href="../index.html#research">研究・実績</a></li>
+          <li><a href="../blog.html">ブログ</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="テーマを切り替える" title="ライト / ダーク切替">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button class="icon-btn nav__toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="article">
+      <div class="container article__wrap">
+        <a href="../blog.html" class="article__back">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          ブログ一覧へ戻る
+        </a>
+
+        <!-- ▼▼ ここから記事の中身 ▼▼ -->
+        <p class="article__meta">2026年5月15日</p>
+        <h1>このサイトをはじめました</h1>
+        <div class="article__tags">
+          <span class="tag">お知らせ</span>
+        </div>
+
+        <div class="prose">
+          <p>
+            はじめまして。研究の記録や日々の学びを残す場所として、この個人サイトをつくりました。
+            最初の記事として、ここでやりたいことを簡単に書いておきます。
+          </p>
+
+          <h2>なぜサイトをつくったのか</h2>
+          <p>
+            論文や発表スライドはあちこちに散らばってしまいがちです。
+            自分の活動をひとつにまとめておく場所があれば、振り返りやすく、人にも紹介しやすいと感じました。
+            SNSの投稿は流れていってしまいますが、自分のサイトなら積み重ねていけます。
+          </p>
+
+          <h2>これから書きたいこと</h2>
+          <ul>
+            <li>解析でつまずいたこと・解決したこと</li>
+            <li>読んで面白かった論文のメモ</li>
+            <li>使ってよかったツールやワークフロー</li>
+          </ul>
+
+          <blockquote>
+            完璧な記事を目指すより、小さくても続けることを大切にしたいと思います。
+          </blockquote>
+
+          <p>
+            どうぞよろしくお願いします。
+          </p>
+        </div>
+        <!-- ▲▲ ここまで記事の中身 ▲▲ -->
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Rafael. All rights reserved.</p>
+      <div class="socials">
+        <a href="mailto:rafael.bioinfo@gmail.com" aria-label="メール" title="メール">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.8 1.7 2.6 1.2 0-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.9l-5.4-7-6.2 7H1.4l7.8-8.9L1 2h7l4.9 6.4L18.9 2zm-2.4 18h1.9L7.6 4H5.5l11 16z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

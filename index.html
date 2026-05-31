@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ▼▼ ここを書き換えてください（サイトのタイトル・説明） ▼▼ -->
+  <title>Rafael | バイオインフォマティクス</title>
+  <meta name="description" content="バイオインフォマティクス研究者 Rafael の個人サイト。研究・経歴・ブログを掲載しています。" />
+  <meta name="author" content="Rafael" />
+  <!-- ▲▲ ここまで ▲▲ -->
+
+  <!-- SNSでシェアされた時の表示（任意） -->
+  <meta property="og:title" content="Rafael | バイオインフォマティクス" />
+  <meta property="og:description" content="研究・経歴・ブログを掲載した個人サイト" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ ヘッダー ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">Rafael<span>.</span></a>
+
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#about">自己紹介</a></li>
+          <li><a href="#experience">経歴・スキル</a></li>
+          <li><a href="#research">研究・実績</a></li>
+          <li><a href="blog.html">ブログ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="テーマを切り替える" title="ライト / ダーク切替">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button class="icon-btn nav__toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ ヒーロー ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="reveal">
+          <!-- ▼▼ 名前・肩書き・自己紹介を書き換えてください ▼▼ -->
+          <h1>Rafael</h1>
+          <p class="hero__role">バイオインフォマティクス研究者</p>
+          <p class="hero__bio">
+            ゲノムデータの解析と、生命科学に役立つソフトウェアづくりに取り組んでいます。
+            このサイトでは、研究の記録や日々の学びをブログとして発信しています。
+          </p>
+          <!-- ▲▲ ここまで ▲▲ -->
+          <div class="hero__cta">
+            <a href="blog.html" class="btn btn--primary">
+              ブログを読む
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#about" class="btn btn--ghost">自己紹介を見る</a>
+          </div>
+        </div>
+
+        <div class="hero__avatar reveal" aria-hidden="true">
+          <!-- 写真に差し替える場合: 下の <svg>...</svg> を <img src="img/me.jpg" alt="プロフィール写真" /> に変更 -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8 2 8 6 8 8c0 4 8 4 8 8 0 2 0 4-4 4M12 2c4 0 4 4 4 6 0 4-8 4-8 8 0 2 0 4 4 4"/><path d="M9 5h6M8.5 9h7M8.5 15h7M9 19h6"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 自己紹介 ============ -->
+    <section class="section section--soft about" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">About</p>
+          <h2>自己紹介</h2>
+        </div>
+        <div class="about__grid">
+          <div class="reveal">
+            <!-- ▼▼ 自己紹介文を書き換えてください ▼▼ -->
+            <p>
+              はじめまして、Rafael です。大学院で計算生物学を学んだのち、
+              次世代シーケンサーから得られる大規模データの解析を専門にしています。
+            </p>
+            <p>
+              生物学・統計学・プログラミングの交差点が好きで、
+              「データから生命のしくみを読み解く」ことをテーマに研究を続けています。
+            </p>
+            <p class="muted">
+              趣味は登山と写真。山で見つけた生きものを観察するのも研究のヒントになっています。
+            </p>
+            <!-- ▲▲ ここまで ▲▲ -->
+          </div>
+          <ul class="facts reveal">
+            <li><span class="k">専門</span><span class="v">バイオインフォマティクス</span></li>
+            <li><span class="k">所属</span><span class="v">〇〇大学 / 〇〇ラボ</span></li>
+            <li><span class="k">拠点</span><span class="v">日本</span></li>
+            <li><span class="k">言語</span><span class="v">日本語 / English</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 経歴・スキル ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Experience &amp; Skills</p>
+          <h2>経歴・スキル</h2>
+        </div>
+
+        <div class="about__grid">
+          <!-- 経歴（タイムライン） -->
+          <div class="reveal">
+            <h3 style="margin:0 0 22px; font-size:1.15rem;">経歴</h3>
+            <ul class="timeline">
+              <!-- ▼▼ 経歴を書き換え・追加してください（li を増やすだけ） ▼▼ -->
+              <li>
+                <p class="when">2023 — 現在</p>
+                <p class="what">研究員 / ポスドク</p>
+                <p class="where">〇〇大学 ゲノム科学研究室</p>
+              </li>
+              <li>
+                <p class="when">2020 — 2023</p>
+                <p class="what">博士課程（計算生物学）</p>
+                <p class="where">〇〇大学大学院</p>
+              </li>
+              <li>
+                <p class="when">2018 — 2020</p>
+                <p class="what">修士課程（生命情報科学）</p>
+                <p class="where">〇〇大学大学院</p>
+              </li>
+              <!-- ▲▲ ここまで ▲▲ -->
+            </ul>
+          </div>
+
+          <!-- スキル -->
+          <div class="reveal">
+            <h3 style="margin:0 0 22px; font-size:1.15rem;">スキル</h3>
+            <div class="skills-grid">
+              <!-- ▼▼ スキルを書き換えてください（chip を増減） ▼▼ -->
+              <div class="skill-card">
+                <h3>プログラミング</h3>
+                <div class="chips">
+                  <span class="chip">Python</span>
+                  <span class="chip">R</span>
+                  <span class="chip">Bash</span>
+                  <span class="chip">SQL</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <h3>解析・ツール</h3>
+                <div class="chips">
+                  <span class="chip">NGS解析</span>
+                  <span class="chip">統計解析</span>
+                  <span class="chip">機械学習</span>
+                  <span class="chip">Git</span>
+                </div>
+              </div>
+              <!-- ▲▲ ここまで ▲▲ -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 研究・論文・実績 ============ -->
+    <section class="section section--soft" id="research">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Research &amp; Works</p>
+          <h2>研究・論文・実績</h2>
+          <p class="section__lead">これまでの研究テーマ・発表・制作物の一覧です。</p>
+        </div>
+
+        <div class="research-list">
+          <!-- ▼▼ 1件 = 1ブロック。コピーして増やせます ▼▼ -->
+          <article class="research-item reveal">
+            <div class="year">2024</div>
+            <div>
+              <h3>一細胞RNA-seqデータからの細胞分化経路の推定</h3>
+              <p class="venue">Journal of Computational Biology（サンプル）</p>
+              <div class="links">
+                <a href="#">論文を読む →</a>
+                <a href="#">コード (GitHub) →</a>
+              </div>
+            </div>
+          </article>
+          <article class="research-item reveal">
+            <div class="year">2023</div>
+            <div>
+              <h3>ゲノム変異アノテーションのための軽量パイプライン</h3>
+              <p class="venue">国内学会ポスター発表（サンプル）</p>
+              <div class="links">
+                <a href="#">スライド →</a>
+                <a href="#">プロジェクト →</a>
+              </div>
+            </div>
+          </article>
+          <article class="research-item reveal">
+            <div class="year">2022</div>
+            <div>
+              <h3>オープンソース解析ツールの開発</h3>
+              <p class="venue">個人プロジェクト（サンプル）</p>
+              <div class="links">
+                <a href="#">GitHub →</a>
+              </div>
+            </div>
+          </article>
+          <!-- ▲▲ ここまで ▲▲ -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 最新のブログ ============ -->
+    <section class="section" id="latest">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Blog</p>
+          <h2>最新の記事</h2>
+        </div>
+        <!-- 記事は js/posts.js から自動で表示されます -->
+        <div class="posts-grid" id="latestPosts"></div>
+        <div class="section__cta">
+          <a href="blog.html" class="btn btn--ghost">すべての記事を見る</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ フッター ============ -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Rafael. All rights reserved.</p>
+      <!-- ▼▼ SNSリンクを書き換えてください（不要なものは <a> ごと削除） ▼▼ -->
+      <div class="socials">
+        <a href="mailto:rafael.bioinfo@gmail.com" aria-label="メール" title="メール">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.8 1.7 2.6 1.2 0-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.9l-5.4-7-6.2 7H1.4l7.8-8.9L1 2h7l4.9 6.4L18.9 2zm-2.4 18h1.9L7.6 4H5.5l11 16z"/></svg>
+        </a>
+      </div>
+      <!-- ▲▲ ここまで ▲▲ -->
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

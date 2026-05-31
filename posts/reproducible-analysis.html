@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>再現性のあるバイオインフォ解析のために | Rafael</title>
+  <meta name="description" content="半年後の自分が再現できる解析を目指して意識している5つのこと。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" class="brand">Rafael<span>.</span></a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="../index.html#about">自己紹介</a></li>
+          <li><a href="../index.html#experience">経歴・スキル</a></li>
+          <li><a href="../index.html#research">研究・実績</a></li>
+          <li><a href="../blog.html">ブログ</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="テーマを切り替える" title="ライト / ダーク切替">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button class="icon-btn nav__toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="article">
+      <div class="container article__wrap">
+        <a href="../blog.html" class="article__back">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          ブログ一覧へ戻る
+        </a>
+
+        <p class="article__meta">2026年5月20日</p>
+        <h1>再現性のあるバイオインフォ解析のために</h1>
+        <div class="article__tags">
+          <span class="tag">バイオインフォ</span>
+          <span class="tag">Python</span>
+          <span class="tag">ワークフロー</span>
+        </div>
+
+        <div class="prose">
+          <p>
+            「3か月前に自分が出した図、どうやって作ったんだっけ……」
+            一度はこんな経験をした人も多いのではないでしょうか。
+            ここでは、<strong>半年後の自分が再現できる解析</strong>を目指して私が意識している5つのことを紹介します。
+          </p>
+
+          <h2>1. 生データには絶対に手を加えない</h2>
+          <p>
+            ダウンロードしたデータは読み取り専用にして、加工結果は別フォルダに保存します。
+            生データを上書きしてしまうと、やり直しがきかなくなります。
+          </p>
+
+          <h2>2. 手作業をスクリプトに置き換える</h2>
+          <p>
+            GUIでのクリック操作は再現できません。前処理から図の出力まで、できるだけコードに残します。
+          </p>
+          <pre><code># 例：解析を1コマンドで再実行できるようにしておく
+python run_pipeline.py --input data/raw --out results/</code></pre>
+
+          <h2>3. 環境を固定する</h2>
+          <p>
+            ツールのバージョン違いで結果が変わることはよくあります。
+            <code>conda</code> や <code>Docker</code> で環境を記録しておきましょう。
+          </p>
+
+          <h2>4. 乱数のシードを固定する</h2>
+          <p>
+            クラスタリングや機械学習では、シードを固定しないと毎回結果が変わります。
+            <code>random_state</code> を必ず指定する習慣をつけます。
+          </p>
+
+          <h2>5. READMEに「動かし方」を書く</h2>
+          <blockquote>
+            未来の自分は、他人だと思って書く。
+          </blockquote>
+          <p>
+            どの順番でスクリプトを動かせば結果が再現できるのか、短くても良いので残しておくと安心です。
+          </p>
+
+          <p>
+            完璧を目指すと続きません。まずは「1. 生データを守る」だけでも始めてみてください。
+          </p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Rafael. All rights reserved.</p>
+      <div class="socials">
+        <a href="mailto:rafael.bioinfo@gmail.com" aria-label="メール" title="メール">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.8 1.7 2.6 1.2 0-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.9l-5.4-7-6.2 7H1.4l7.8-8.9L1 2h7l4.9 6.4L18.9 2zm-2.4 18h1.9L7.6 4H5.5l11 16z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
